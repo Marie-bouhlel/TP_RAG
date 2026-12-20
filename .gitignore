@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Index regenable
+chroma_db/
+
+# IDE et fichiers systeme
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
